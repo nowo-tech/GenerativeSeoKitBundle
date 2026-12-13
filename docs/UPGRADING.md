@@ -3,6 +3,7 @@
 ## Table of contents
 
 - [Unreleased](#unreleased)
+- [To 2.0.1](#to-201)
 - [To 2.0.0](#to-200)
 - [To 1.7.1](#to-171)
 - [To 1.7.0](#to-170)
@@ -19,6 +20,14 @@
 - [To 1.0.0](#to-100)
 
 ## Unreleased
+
+## To 2.0.1
+
+From **2.0.0**:
+
+```bash
+composer update nowo-tech/generative-seo-kit-bundle
+```
 
 ## To 2.0.0
 
