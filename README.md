@@ -79,7 +79,6 @@ See [docs/DEMO-FRANKENPHP.md](docs/DEMO-FRANKENPHP.md).
 - [Installation](docs/INSTALLATION.md)
 - [Configuration](docs/CONFIGURATION.md)
 - [Usage](docs/USAGE.md)
-- [Architecture: ports, SeoKit bridge, standard Symfony and DDD hosts](docs/ARCHITECTURE.md)
 - [Contributing](docs/CONTRIBUTING.md)
 - [Code of Conduct](CODE_OF_CONDUCT.md)
 - [Changelog](docs/CHANGELOG.md)
@@ -93,6 +92,7 @@ See [docs/DEMO-FRANKENPHP.md](docs/DEMO-FRANKENPHP.md).
 
 ### Additional documentation
 
+- [Architecture: ports, SeoKit bridge, standard Symfony and DDD hosts](docs/ARCHITECTURE.md)
 - [PSR evaluation (REQ-CS-007)](docs/PSR.md)
 - [Demo with FrankenPHP](docs/DEMO-FRANKENPHP.md) (includes worker mode)
 - [FrankenPHP worker audit](docs/FRANKENPHP-WORKER-AUDIT.md)
